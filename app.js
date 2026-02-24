@@ -1,2 +1,7 @@
 console.log("Student Portal API v1");
-onsole.log("Student Portal API - Production Ready");
+console.log("Student Portal API - Production Ready");
+console.log("Student Portal API v2");
+
+function login(username, password) {
+    return "User logged in";
+}
